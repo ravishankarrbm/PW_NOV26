@@ -13,7 +13,7 @@ test("Test to verify page execution",async({page})=>{
     //**we can use fixture(predefined set of codes) page near async
 
     //launch the browser
-    await page.goto("https://www.salesfor.com/in/");
+    await page.goto("https://www.salesforcesound.com/in/");
 
     //wait to see the page opening --add timeout
     await page.waitForTimeout(5000);
